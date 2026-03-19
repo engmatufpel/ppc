@@ -13,3 +13,5 @@ Este repositório e o site associado estão em fase inicial de desenvolvimento e
 O objetivo deste espaço é criar um ambiente colaborativo, transparente e versionado para o currículo do curso, integrando dados automatizados para a geração das ementas e matriz curricular.
 
 Acompanhe as atualizações pelo repositório oficial no GitHub.
+
+O aqruivo README.md foi adicionado.
