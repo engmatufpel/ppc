@@ -61,5 +61,6 @@ A manutenção deste PPC foi pensada para facilitar o trabalho conjunto do corpo
 
 📞 Coordenação
 
-Sergio Cava 
+Prof. Dr. Sergio da Silva Cava
+
 Coordenador do Curso de Engenharia de Materiais - UFPel
