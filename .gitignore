@@ -1,0 +1,21 @@
+# Pastas de compilação do Quarto
+/.quarto/
+/_site/
+
+# Ignorar a pasta docs se for usar GitHub Actions no futuro,
+# mas por enquanto, se for usar o build manual, comente a linha abaixo:
+# /docs/
+
+# Python (para quando os scripts entrarem em ação)
+__pycache__/
+*.pyc
+.env
+
+# Arquivos temporários de dados (evita subir as planilhas cacheadas)
+/dados/*.csv
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+**/*.quarto_ipynb

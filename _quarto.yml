@@ -1,0 +1,17 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "PPC - Eng. de Materiais UFPel"
+  description: "Versão online do Projeto Pedagógico do Curso"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Início
+
+format:
+  html:
+    theme: cosmo
+    toc: false
+    lang: pt-BR
